@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OmniSight BEV | Perception Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard">
+        <header>
+            <h1>OmniSight <span>Perception Console</span></h1>
+            <div class="status-indicator">
+                <span class="blinker"></span>
+                <p>NATIVE T-1 INFERENCE ACTIVE</p>
+            </div>
+        </header>
+
+        <main class="grid-container">
+            <!-- Central Intelligence Display -->
+            <section class="card main-viz">
+                <div class="card-header">
+                    <h2>Live Payload: Multi-View Sequence & BEV Occupancy Map</h2>
+                </div>
+                <!-- MAKE SURE YOUR FINAL_OUTPUT.gif IS IN THE SAME FOLDER (ui/) -->
+                <img src="FINAL_OUTPUT.gif" alt="6-Camera Birds-Eye View Real-time Output" class="live-gif">
+            </section>
+
+            <!-- Metrics -->
+            <section class="card metrics-card">
+                <div class="card-header">
+                    <h2>Safety-First Model Architecture</h2>
+                </div>
+                <div class="metrics-grid">
+                    <div class="metric-box">
+                        <h3>Sensor Modality Constraint</h3>
+                        <p class="data">Camera-Only</p>
+                    </div>
+                    <div class="metric-box">
+                        <h3>Tested Inference Execution</h3>
+                        <p class="data">< 50ms / 20 FPS</p>
+                    </div>
+                    <div class="metric-box warning">
+                        <h3>Near-Field Safety Penalty</h3>
+                        <p class="data">3.0x Loss Weight</p>
+                    </div>
+                    <div class="metric-box">
+                        <h3>Temporal Context Mapping</h3>
+                        <p class="data">Active (T-1 Frame)</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
